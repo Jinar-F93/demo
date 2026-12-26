@@ -1,3 +1,3 @@
 # DEMO
 
-DESCRIPTION 
+Some plain text for describing the project
